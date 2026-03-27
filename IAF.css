@@ -1,0 +1,127 @@
+body {
+margin:0;
+font-family:-apple-system,Segoe UI;
+background:linear-gradient(135deg,#0f172a,#1e293b);
+color:white;
+}
+
+header {
+text-align:center;
+padding:15px;
+}
+
+.logo-title {
+display:flex;
+justify-content:center;
+align-items:center;
+gap:10px;
+}
+
+.logo-title img {
+width:50px;
+border-radius:8px;
+}
+
+/* Layout */
+main {
+display:grid;
+grid-template-columns:1fr 2fr 1fr;
+gap:15px;
+padding:15px;
+}
+
+/* Cards */
+.card {
+background:rgba(255,255,255,0.08);
+padding:15px;
+border-radius:12px;
+backdrop-filter:blur(12px);
+transition:0.3s;
+}
+
+.card:hover {
+transform:scale(1.02);
+}
+
+/* Map */
+#map {
+height:400px;
+border-radius:10px;
+}
+
+/* Survival */
+#search {
+width:100%;
+padding:8px;
+margin-bottom:10px;
+border-radius:8px;
+border:none;
+}
+
+#tips-list {
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.tip-box {
+background:rgba(0,0,0,0.3);
+padding:10px;
+border-radius:10px;
+animation:fade 0.3s ease;
+}
+
+@keyframes fade {
+from{opacity:0; transform:translateY(10px);}
+to{opacity:1;}
+}
+
+/* Chat */
+#chat-box {
+height:300px;
+overflow-y:auto;
+background:rgba(0,0,0,0.3);
+padding:10px;
+border-radius:10px;
+}
+
+.msg {
+padding:8px;
+margin:5px 0;
+border-radius:10px;
+background:#2563eb;
+width:fit-content;
+max-width:70%;
+}
+
+.time {
+font-size:10px;
+opacity:0.7;
+}
+
+/* Input */
+.chat-input {
+display:flex;
+margin-top:10px;
+gap:10px;
+}
+
+#chat-input {
+flex:1;
+padding:10px;
+border-radius:10px;
+border:none;
+}
+
+#send-btn {
+padding:10px;
+background:#2563eb;
+border:none;
+color:white;
+border-radius:10px;
+cursor:pointer;
+}
+
+#send-btn:hover {
+background:#1d4ed8;
+}

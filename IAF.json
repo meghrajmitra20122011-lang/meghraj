@@ -1,0 +1,57 @@
+[
+  {
+    "environment": "Desert",
+    "tips": [
+      "Carry at least 4–5 liters of water per day per person.",
+      "Travel during early morning or night to avoid extreme heat.",
+      "Wear light-colored loose clothes and cover your head.",
+      "Use sunglasses and cloth to protect from sandstorms.",
+      "Avoid eating too much dry food without water.",
+      "Mark your path to avoid getting lost in open terrain."
+    ]
+  },
+  {
+    "environment": "Jungle",
+    "tips": [
+      "Stay on visible trails and avoid unknown plants.",
+      "Boil or purify water before drinking.",
+      "Use insect repellent to avoid mosquito-borne diseases.",
+      "Carry a knife or multitool for cutting and protection.",
+      "Stay alert for animals and avoid making sudden noise.",
+      "Wear full-sleeve clothing to prevent scratches."
+    ]
+  },
+  {
+    "environment": "Mountain",
+    "tips": [
+      "Check weather conditions before climbing.",
+      "Carry warm clothes and thermal layers.",
+      "Use proper trekking shoes with good grip.",
+      "Stay hydrated even in cold weather.",
+      "Avoid climbing alone in risky areas.",
+      "Carry a map and compass for navigation."
+    ]
+  },
+  {
+    "environment": "Urban Disaster",
+    "tips": [
+      "Keep emergency contacts saved in your phone.",
+      "Have a first aid kit ready at all times.",
+      "Stay away from damaged buildings.",
+      "Listen to official announcements and alerts.",
+      "Store dry food and clean water.",
+      "Keep flashlight and power bank ready."
+    ]
+  },
+  {
+    "environment": "Arctic / Cold",
+    "tips": [
+      "Wear multiple layers to retain body heat.",
+      "Avoid sweating as it can cause hypothermia.",
+      "Keep your hands and feet dry.",
+      "Build shelter to protect from wind.",
+      "Consume high-calorie food for energy.",
+      "Stay active to maintain body temperature."
+    ]
+  }
+]

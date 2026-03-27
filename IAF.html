@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>IAF Support Website</title>
+
+<link rel="stylesheet" href="IAF.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo-title">
+        <img src="iaf_logo.png">
+        <h1>IAF Support Website</h1>
+    </div>
+</header>
+
+<main>
+
+<!-- SURVIVAL -->
+<section class="card">
+<h2>Survival Tips</h2>
+
+<input id="search" placeholder="Search tips...">
+
+<select id="env-select">
+<option value="Desert" selected>Desert</option>
+</select>
+
+<div id="tips-list"></div>
+</section>
+
+<!-- MAP -->
+<section class="card">
+<h2>World Map</h2>
+<div id="map"></div>
+</section>
+
+<!-- CHAT -->
+<section class="card">
+<h2>Global Chat</h2>
+
+<div id="chat-box"></div>
+
+<div class="chat-input">
+<input id="chat-input" placeholder="Type message...">
+<button id="send-btn">Send</button>
+</div>
+
+</section>
+
+</main>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="map.js"></script>
+<script src="IAF.js"></script>
+
+</body>
+</html>
